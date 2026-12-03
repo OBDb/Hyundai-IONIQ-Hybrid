@@ -1,0 +1,17 @@
+command_id: 7E0.012C
+test_cases:
+- expected_values:
+    EGR_PCT: 0
+  response: 7E803412C00
+- expected_values:
+    EGR_PCT: 33.72549
+  response: 7E803412C56
+- expected_values:
+    EGR_PCT: 36.07843
+  response: 7E803412C5C
+- expected_values:
+    EGR_PCT: 39.21569
+  response: 7E803412C64
+- expected_values:
+    EGR_PCT: 57.64706
+  response: 7E803412C93

@@ -1,0 +1,5 @@
+command_id: 7E0.0105
+test_cases:
+- expected_values:
+    ECT: 36
+  response: '7E8 03 41 05 4C '
