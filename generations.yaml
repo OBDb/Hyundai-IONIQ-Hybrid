@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Hyundai_Ioniq"
+
+generations:
+  - name: "First Generation (AE)"
+    start_year: 2016
+    end_year: 2022
+    description: "Hybrid liftback on Hyundai's AE platform, shared with the IONIQ Plug-in Hybrid and IONIQ Electric. A 1.6 L Kappa GDi engine with a six-speed dual-clutch transmission and a 1.56 kWh lithium-ion polymer battery. Facelifted for 2020."
